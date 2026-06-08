@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Identity</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b3d1f;
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 700px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 2px solid rgba(255, 255, 255, 0.2);
+      border-radius: 18px;
+      padding: 30px 25px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.4rem;
+      margin-bottom: 28px;
+      color: #e8ffe8;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .info {
+      display: grid;
+      gap: 16px;
+    }
+
+    .item {
+      padding: 14px 16px;
+      background: rgba(0, 0, 0, 0.15);
+      border-left: 5px solid #b6ffb6;
+      border-radius: 10px;
+    }
+
+    .label {
+      font-size: 1.05rem;
+      font-weight: bold;
+      color: #d6ffd6;
+    }
+
+    .value {
+      font-size: 1.4rem;
+      margin-top: 6px;
+      color: #ffffff;
+    }
+
+    .small .value {
+      font-size: 1.2rem;
+    }
+
+    .large .value {
+      font-size: 1.8rem;
+    }
+      .next-btn {
+      display: inline-block;
+      margin-top: 22px;
+      padding: 12px 22px;
+      background: #e8ffe8;
+      color: #0b3d1f;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 10px;
+      transition: 0.3s ease;
+    }
+
+    .next-btn:hover {
+      background: #b6ffb6;
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>My Identity</h1>
+
+    <div class="info">
+      <div class="item large">
+        <div class="label">NAMES :</div>
+        <div class="value">ISHIMWE GISUBIZO BLAISE</div>
+      </div>
+
+      <div class="item">
+        <div class="label">CLASS :</div>
+        <div class="value">S6 MEG</div>
+      </div>
+
+      <div class="item small">
+        <div class="label">SCHOOL :</div>
+        <div class="value">ES MARIE ADELAIDE</div>
+      </div>
+
+      <div class="item">
+        <div class="label">DATE OF BIRTH :</div>
+        <div class="value">07/08/2007</div>
+      </div>
+    </div>
+
+    <a class="next-btn" href="blaise14.html">Next</a>
+  </div>
+</body>
+</html>
